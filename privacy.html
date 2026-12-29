@@ -3,60 +3,125 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy - IlmPath</title>
+  <title>IlmPath — Privacy Policy</title>
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.6; max-width: 760px; margin: 40px auto; padding: 0 20px; color: #1f2937; }
-    h1, h2 { color: #111827; }
-    h1 { border-bottom: 1px solid #e5e7eb; padding-bottom: 10px; }
-    .meta { color: #6b7280; font-size: 0.95em; margin-bottom: 24px; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: linear-gradient(180deg, #0F1B33 0%, #070D1A 100%);
+      color: #FBF6EA;
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 40px 24px 60px;
+    }
+    h1 {
+      color: #D4AF37;
+      font-size: 2rem;
+      margin-bottom: 6px;
+    }
+    .date {
+      color: #F3DFA2;
+      font-size: 0.9rem;
+      margin-bottom: 32px;
+      opacity: 0.85;
+    }
+    .card {
+      background: #162440;
+      border: 1px solid rgba(212, 175, 55, 0.28);
+      border-radius: 16px;
+      padding: 20px 24px;
+      margin-bottom: 18px;
+    }
+    h2 {
+      color: #F3DFA2;
+      font-size: 1.15rem;
+      margin-top: 0;
+      margin-bottom: 10px;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 0;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    a {
+      color: #D4AF37;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    code {
+      background: rgba(7, 13, 26, 0.6);
+      color: #F3DFA2;
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.9em;
+    }
   </style>
 </head>
 <body>
-  <h1>Privacy Policy for IlmPath</h1>
-  <p class="meta">Effective Date: December 25, 2026</p>
+  <main class="container">
+    <h1>IlmPath — Privacy Policy</h1>
+    <p class="date"><strong>Effective Date:</strong> December 29, 2026</p>
 
-  <p>IlmPath ("we", "our", or "the app") is committed to protecting your privacy. This Privacy Policy explains what information we collect, how we use it, and your rights when using the IlmPath Android application.</p>
+    <section class="card">
+      <h2>1. What We Collect</h2>
+      <p>IlmPath collects only the data needed to run the app and sync your progress:</p>
+      <ul>
+        <li><strong>Account Info (optional):</strong> If you sign up with Firebase Authentication, we store your email address and username. You can also use the app in Guest Mode without an account.</li>
+        <li><strong>App Progress &amp; Preferences:</strong> Your onboarding answers (goal, daily minutes, reminder preference), prayer streaks, Hilal count, and Quran bookmarks. These are stored locally on your device (<code>SharedPreferences</code>) and, if signed in, synced to <strong>Firebase Firestore</strong>.</li>
+        <li><strong>Purchase Status:</strong> When you buy the one-time 60 TL <strong>IlmPath Full Access</strong> unlock, Google Play processes the payment. IlmPath never sees or stores your card or banking details—we only store whether your account/device has unlocked full access.</li>
+      </ul>
+    </section>
 
-  <h2>1. Information We Collect</h2>
-  <ul>
-    <li><strong>Account Information (Firebase Authentication):</strong> We use Firebase Authentication to support anonymous sign-in and email-based sign-in. If you create or link an account using your email address, we store your email address and a unique user ID (UID).</li>
-    <li><strong>Username / Display Name:</strong> If you choose to set a username or display name within the app, it is stored in your user profile.</li>
-    <li><strong>Feature Requests & Feedback:</strong> If you submit a feature request or upvote an idea, we store the request title, description, category, vote count, voter IDs, and an optional email address if you choose to provide one for updates.</li>
-    <li><strong>Precise Location (GPS):</strong> With your permission, the app uses your device's location services to calculate accurate prayer times and synchronize your daily schedule. Your location is not sold or shared with advertisers.</li>
-    <li><strong>Push Notification Data (Firebase Cloud Messaging):</strong> If you enable notifications, we process Firebase Cloud Messaging (FCM) tokens and topic subscriptions (such as <code>feature_updates</code> and specific request update topics) to deliver relevant alerts.</li>
-    <li><strong>Local Storage & Cache:</strong> The app stores settings, preferences (such as haptics and tasbih counter state), and cached Quran audio files locally on your device to enable offline playback and faster performance.</li>
-  </ul>
+    <section class="card">
+      <h2>2. How We Use Your Data</h2>
+      <ul>
+        <li>Save and sync your learning streak, bookmarks, and settings.</li>
+        <li>Verify and restore your one-time 60 TL lifetime purchase across reinstalls or devices.</li>
+        <li>Schedule local daily prayer and study reminders on your device (if enabled).</li>
+      </ul>
+      <p>We <strong>do not</strong> sell your personal data, run third-party ad trackers, or share your information with data brokers.</p>
+    </section>
 
-  <h2>2. Payments & In-App Purchases</h2>
-  <p>IlmPath offers a 3-day free trial followed by a 60 TL one-time purchase to unlock full access. All payments are processed securely through <strong>Google Play Billing</strong>. We do not collect, store, or process your credit card or banking information directly. We only receive purchase confirmation status and store your trial or entitlement status associated with your user ID in Firebase Firestore.</p>
+    <section class="card">
+      <h2>3. Third-Party Services</h2>
+      <p>IlmPath relies on:</p>
+      <ul>
+        <li><strong>Google Firebase</strong> (Authentication &amp; Cloud Firestore) to manage accounts and sync progress.</li>
+        <li><strong>Google Play Billing</strong> to process and verify the one-time 60 TL purchase.</li>
+      </ul>
+      <p>These services handle data under Google’s Privacy Policy.</p>
+    </section>
 
-  <h2>3. How We Use Your Information</h2>
-  <ul>
-    <li>To provide, operate, and maintain core app features including prayer times, Quran audio caching, and user preferences.</li>
-    <li>To manage your account, trial period, and one-time purchase access.</li>
-    <li>To process, display, and send notifications regarding feature requests you submit or upvote.</li>
-    <li>To improve app reliability and respond to support inquiries.</li>
-  </ul>
+    <section class="card">
+      <h2>4. Data Retention &amp; Account Deletion</h2>
+      <ul>
+        <li><strong>Local data</strong> stays on your device until you clear app storage or uninstall IlmPath.</li>
+        <li><strong>Account &amp; cloud data:</strong> You can request full deletion of your account and Firestore data anytime by emailing <a href="mailto:support.ilmpath@gmail.com">support.ilmpath@gmail.com</a>. We will delete it within 30 days.</li>
+      </ul>
+    </section>
 
-  <h2>4. Third-Party Services</h2>
-  <p>IlmPath uses the following trusted third-party services, each governed by its own privacy policy:</p>
-  <ul>
-    <li><strong>Google Firebase</strong> (Authentication, Cloud Firestore, Cloud Messaging)</li>
-    <li><strong>Google Play Services / Google Play Billing</strong> (In-app purchases and payment processing)</li>
-  </ul>
-  <p>We do <strong>not</strong> sell your personal data, and we do <strong>not</strong> use third-party advertising networks.</p>
+    <section class="card">
+      <h2>5. Children’s Privacy</h2>
+      <p>IlmPath does not knowingly collect personal information from children under 13 without parental consent. If you believe a child has submitted personal data, contact us to remove it.</p>
+    </section>
 
-  <h2>5. Data Retention & Deletion</h2>
-  <p>We retain your account and feature request data only for as long as necessary to provide the service. You may request deletion of your account and associated personal data at any time by contacting us at the email address below.</p>
+    <section class="card">
+      <h2>6. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy as IlmPath grows. The latest version will always be available at <a href="https://catzezoo.github.io/ilmpath-legal/privacy.html">https://catzezoo.github.io/ilmpath-legal/privacy.html</a>.</p>
+    </section>
 
-  <h2>6. Children's Privacy</h2>
-  <p>IlmPath is not intended for children under the age of 13. We do not knowingly collect personally identifiable information from children under 13. If you believe a child has provided us with personal data, please contact us so we can remove it.</p>
-
-  <h2>7. Changes to This Policy</h2>
-  <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated effective date.</p>
-
-  <h2>8. Contact Us</h2>
-  <p>If you have any questions about this Privacy Policy or wish to request data deletion, please contact us at:<br>
-  <strong>Email:</strong> <a href="mailto:support.ilmpath@gmail.com">support.ilmpath@gmail.com</a></p>
+    <section class="card">
+      <h2>7. Contact</h2>
+      <p>Questions about privacy or data deletion? Email <a href="mailto:support.ilmpath@gmail.com">support.ilmpath@gmail.com</a>.</p>
+    </section>
+  </main>
 </body>
 </html>
